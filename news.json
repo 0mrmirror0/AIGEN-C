@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-29T03:11:19.971186+00:00",
+  "updatedAt": "2026-11-29T12:23:32.712408+00:00",
   "items": [
+    {
+      "title": "29/11/2026",
+      "text": "Dopo il grafico delle ricerche matematiche accelerate dalle AI, l'impatto dell'AI sulle ricerche di biologia",
+      "url": "https://t.me/AIGEN_C/505",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/505/video-7b2018bbfc.jpg"
+      }
+    },
     {
       "title": "28/11/2026",
       "text": "The Guardian si è accorto di ciò a cui accennavamo, e la notizia potrebbe diventare mainstream. Forse domani (o dopo) anche da noi in Italia. Nel frattempo, qui... Hanno preso piede le dichiarazioni e i rumors sempre più…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/503/video-636204100e.jpg"
-      }
-    },
-    {
-      "title": "27/11/2026",
-      "text": "Bucata anche la US Air Force; è caduto Cloud One, il servizio di cloud unificato. Lanciato nel 2017, è uno dei progetti a più alto budget. Unifica i servizi microsoft, adobe, oracle, google. . Raccoglie e fonde dati rada…",
-      "url": "https://t.me/AIGEN_C/502",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/502/image-9f5cd1e01f.jpg"
       }
     }
   ]
