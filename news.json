@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-29T20:47:37.672603+00:00",
+  "updatedAt": "2026-11-30T02:31:06.056032+00:00",
   "items": [
+    {
+      "title": "29/11/2026",
+      "text": "C'è un aggiornamento ai rumors citati durante la puntata di 40 Minuti nel Futuro su Border Nights. Come prima cosa, confermati anche da Elon Musk: Ora sembra che sia un laboratorio di frontiera (non due) ad aver risolto …",
+      "url": "https://t.me/AIGEN_C/506",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/506/image-f6632556c0.jpg"
+      }
+    },
     {
       "title": "29/11/2026",
       "text": "Dopo il grafico delle ricerche matematiche accelerate dalle AI, l'impatto dell'AI sulle ricerche di biologia",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/504/image-c4f8bcd5c0.jpg"
-      }
-    },
-    {
-      "title": "28/11/2026",
-      "text": "Parlo spesso di Singolarità, la nuova era in cui siamo entrati quando Claude ha risolto l'ipotesi Riemann. La Singolarità è quella fase di esplosione tecnologica verticale, 100 anni di progresso condensati in 5 anni, una…",
-      "url": "https://t.me/AIGEN_C/503",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/503/video-636204100e.jpg"
       }
     }
   ]
