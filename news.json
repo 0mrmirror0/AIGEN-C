@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-01T04:04:31.909487+00:00",
+  "updatedAt": "2026-12-01T22:58:41.922472+00:00",
   "items": [
+    {
+      "title": "01/12/2026",
+      "text": "E' in arrivo in questi minuti Tre Minuti nel Futuro, la newsletter settimanale di AIGEN-C che riassume le novità più calde della settimana. Controllate la posta e assicuratevi di marcarla come \"non spam\" se per caso qual…",
+      "url": "https://t.me/AIGEN_C/510",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/510/image-efa0f58e79.jpg"
+      }
+    },
+    {
+      "title": "01/12/2026",
+      "text": "Andy Burnham, primo ministro inglese, sul Guardian di oggi: \"Nel momento in cui l'AI avanza verso sistemi che possono svilupparsi da soli senza il controllo umano, noto come Recursive Self Improvement (RSI), il mondo si …",
+      "url": "https://t.me/AIGEN_C/509",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/509/image-be8656d4ec.jpg"
+      }
+    },
     {
       "title": "30/11/2026",
       "text": "Google Deepmind fa ufficialmente sapere di essere entrata in RSI, o Recursive Self-Improvement / Recursive SuperIntelligence. Afferma infatti che i sistemi AI di Google stanno migliorando sè stessi sempre di più. Il ragg…",
@@ -8,24 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/508/image-9c8f83b229.jpg"
-      }
-    },
-    {
-      "title": "30/11/2026",
-      "text": "Quattro anni fa il mondo ha cominciato a cambiare. Solo quattro anni per entrare nella Singolarità.",
-      "url": "https://t.me/AIGEN_C/507",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/507/image-4e6afab961.jpg"
-      }
-    },
-    {
-      "title": "29/11/2026",
-      "text": "C'è un aggiornamento ai rumors citati durante la puntata di 40 Minuti nel Futuro su Border Nights. Come prima cosa, confermati anche da Elon Musk: Ora sembra che sia un laboratorio di frontiera (non due) ad aver risolto …",
-      "url": "https://t.me/AIGEN_C/506",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/506/image-f6632556c0.jpg"
       }
     }
   ]
