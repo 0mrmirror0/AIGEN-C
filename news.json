@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-02T18:06:54.371818+00:00",
+  "updatedAt": "2026-12-03T19:50:18.814294+00:00",
   "items": [
+    {
+      "title": "03/12/2026",
+      "text": "L'università di Yale ha sviluppato una tecnologia che consente di controllare videogame con il pensiero. A.differenza di Neuralink (che prevede l'installazione di un chip nel cranio, con filamenti che si allungano nel ce…",
+      "url": "https://t.me/AIGEN_C/514",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/514/video-774f86aa75.jpg"
+      }
+    },
     {
       "title": "02/12/2026",
       "text": "Come intercettare droni non autorizzati? Con una \"barriera volante\" di 1000 droni, dichiara questa azienda. É la stessa tecnologia che si usa come alternativa agli spettacoli pirotecnici (e che presto consentirà di mostr…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/512/image-9708d82ee5.jpg"
-      }
-    },
-    {
-      "title": "02/12/2026",
-      "text": "Gemini Neon sta battendo tutti i modelli open. Grazie a Neon, Google torna a occupare un posto di prestigio nell’innovazione. Google e Amazon sembravano i due grandi assenti dalla corsa alla ASI. Oggi non solo Neon sta m…",
-      "url": "https://t.me/AIGEN_C/511",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/511/image-ab4b6092a2.jpg"
       }
     }
   ]
