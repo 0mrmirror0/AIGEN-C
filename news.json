@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-03T19:50:18.814294+00:00",
+  "updatedAt": "2026-12-04T10:07:56.717395+00:00",
   "items": [
+    {
+      "title": "04/12/2026",
+      "text": "L'era della Singolarità é iniziata anche per il gaming. Nuovi giochi su Stream ogni mese, il grafico degli ultimi 20 anni. [Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI e Singolarità: ]",
+      "url": "https://t.me/AIGEN_C/516",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/516/video-a59948eb05.jpg"
+      }
+    },
+    {
+      "title": "04/12/2026",
+      "text": "Ieri non siamo saltati sul carrozzone della post-quantum encryption, notizia arrivata fino in Italia. Si, NSA e le grandi del tech hanno comunicato che é necessario passare prima possibile alla post-quantum encryption, m…",
+      "url": "https://t.me/AIGEN_C/515",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/515/image-79dad0a55e.jpg"
+      }
+    },
     {
       "title": "03/12/2026",
       "text": "L'università di Yale ha sviluppato una tecnologia che consente di controllare videogame con il pensiero. A.differenza di Neuralink (che prevede l'installazione di un chip nel cranio, con filamenti che si allungano nel ce…",
@@ -8,24 +26,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/514/video-774f86aa75.jpg"
-      }
-    },
-    {
-      "title": "02/12/2026",
-      "text": "Come intercettare droni non autorizzati? Con una \"barriera volante\" di 1000 droni, dichiara questa azienda. É la stessa tecnologia che si usa come alternativa agli spettacoli pirotecnici (e che presto consentirà di mostr…",
-      "url": "https://t.me/AIGEN_C/513",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/513/video-ffe2e22c74.jpg"
-      }
-    },
-    {
-      "title": "02/12/2026",
-      "text": "Sempre su Amazon, nel keynote di AWS re:Invent ieri Sam Altman ha raccontato che, spostando alcuni carichi di lavoro di OpenAI su AWS... ...gli ingegneri OpenAI pensavano ci fosse un problema perché *tutto andava troppo …",
-      "url": "https://t.me/AIGEN_C/512",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/512/image-9708d82ee5.jpg"
       }
     }
   ]
