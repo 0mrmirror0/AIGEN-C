@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-05T01:59:20.893357+00:00",
+  "updatedAt": "2026-12-05T10:30:38.636737+00:00",
   "items": [
+    {
+      "title": "05/12/2026",
+      "text": "Un momento per sorridere. [Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI e Singolarità: ]",
+      "url": "https://t.me/AIGEN_C/517",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/517/image-9cb7711c53.jpg"
+      }
+    },
     {
       "title": "04/12/2026",
       "text": "L'era della Singolarità é iniziata anche per il gaming. Nuovi giochi su Stream ogni mese, il grafico degli ultimi 20 anni. [Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI e Singolarità: ]",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/515/image-79dad0a55e.jpg"
-      }
-    },
-    {
-      "title": "03/12/2026",
-      "text": "L'università di Yale ha sviluppato una tecnologia che consente di controllare videogame con il pensiero. A.differenza di Neuralink (che prevede l'installazione di un chip nel cranio, con filamenti che si allungano nel ce…",
-      "url": "https://t.me/AIGEN_C/514",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/514/video-774f86aa75.jpg"
       }
     }
   ]
