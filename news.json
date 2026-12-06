@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06T09:17:45.878246+00:00",
+  "updatedAt": "2026-12-06T18:05:46.563440+00:00",
   "items": [
+    {
+      "title": "06/12/2026",
+      "text": "Prima o poi ce la faremo a sconfiggere le zanzare...! Con il laser da 1000 usd, con i droni, con qualsiasi cosa. [Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI e Singolarità: ]",
+      "url": "https://t.me/AIGEN_C/518",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/518/video-29d767de68.jpg"
+      }
+    },
     {
       "title": "05/12/2026",
       "text": "Un momento per sorridere. [Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI e Singolarità: ]",
@@ -17,15 +26,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/516/video-a59948eb05.jpg"
-      }
-    },
-    {
-      "title": "04/12/2026",
-      "text": "Ieri non siamo saltati sul carrozzone della post-quantum encryption, notizia arrivata fino in Italia. Si, NSA e le grandi del tech hanno comunicato che é necessario passare prima possibile alla post-quantum encryption, m…",
-      "url": "https://t.me/AIGEN_C/515",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/515/image-79dad0a55e.jpg"
       }
     }
   ]
