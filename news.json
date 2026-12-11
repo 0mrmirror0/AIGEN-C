@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-11T04:12:47.966841+00:00",
+  "updatedAt": "2026-12-11T21:14:42.529638+00:00",
   "items": [
+    {
+      "title": "11/12/2026",
+      "text": "Rilasciato pochi minuti fa GPT 6.3, per ora è disponibile via API. Promette performance interessanti. I nostri agenti non lo vedono ancora*, e arriverà successivamente in app e sul web. *aggiornamento - C1, basato su Ope…",
+      "url": "https://t.me/AIGEN_C/530",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/530/image-0dc4c4d7bf.jpg"
+      }
+    },
     {
       "title": "10/12/2026",
       "text": "[2/2] Anthropic ha definito il Gaberil 'token illeggibili', ma c'é chi ha provato a far leggere il Gaberil a un'altra AI, e sono emerse parole relative alla fisica. Risulta che il modello stava effettivente risolvendo un…",
@@ -13,15 +22,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/526/image-ad9aa246b0.jpg"
-      }
-    },
-    {
-      "title": "10/12/2026",
-      "text": "Abbiamo consumato 3.2 Billion token, ovvero 3200 miliardi di token, da quando abbiamo aperto l'account su ChatGPT. Non avevamo idea di averne consumati così tanti. Tanti si.. anche se dipende dai punti di vista: il creat…",
-      "url": "https://t.me/AIGEN_C/525",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/525/image-2a9d8a63be.jpg"
       }
     }
   ]
