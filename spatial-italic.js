@@ -14,7 +14,8 @@
 
   const lightbox=$('#evidenceLightbox');
   const lightboxMedia=$('[data-lightbox-media]');
-  const contentCardCount=evidence?.cards.filter(card=>!card.newsletter).length||0;
+  const lightboxIndexes=evidence?.cards.map((card,index)=>({card,index})).filter(({card})=>!card.newsletter&&!card.plain).map(({index})=>index)||[];
+  const contentCardCount=lightboxIndexes.length;
   let activeCardIndex=0;
   let touchStartX=0;
   const closeLightbox=()=>{lightbox.close();lightboxMedia.innerHTML='';};
@@ -31,16 +32,16 @@
     $('[data-lightbox-description]').textContent=card.description||'';
     $('[data-lightbox-credit]').textContent=card.credit||'';
     $('[data-lightbox-credit]').href=card.source||'#';
-    $('[data-lightbox-counter]').textContent=`${index+1} / ${contentCardCount}`;
+    $('[data-lightbox-counter]').textContent=`${lightboxIndexes.indexOf(index)+1} / ${contentCardCount}`;
     if(!lightbox.open)lightbox.showModal();
   };
-  const navigateLightbox=direction=>showCard((activeCardIndex+direction+contentCardCount)%contentCardCount);
+  const navigateLightbox=direction=>{const position=lightboxIndexes.indexOf(activeCardIndex);showCard(lightboxIndexes[(position+direction+contentCardCount)%contentCardCount]);};
   $('.lightboxPrev')?.addEventListener('click',()=>navigateLightbox(-1));
   $('.lightboxNext')?.addEventListener('click',()=>navigateLightbox(1));
   lightbox?.addEventListener('keydown',event=>{if(event.key==='ArrowLeft')navigateLightbox(-1);if(event.key==='ArrowRight')navigateLightbox(1);});
   lightbox?.addEventListener('touchstart',event=>{touchStartX=event.changedTouches[0]?.clientX||0;},{passive:true});
   lightbox?.addEventListener('touchend',event=>{const distance=(event.changedTouches[0]?.clientX||0)-touchStartX;if(Math.abs(distance)>55)navigateLightbox(distance>0?-1:1);},{passive:true});
-  $$('.evidenceCard').forEach(card=>{const open=()=>showCard(Number(card.dataset.cardIndex));card.addEventListener('click',open);card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();open();}});});
+  $$('.evidenceCard:not(.plainCard)').forEach(card=>{const open=()=>showCard(Number(card.dataset.cardIndex));card.addEventListener('click',open);card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();open();}});});
 
   const waitlist=$('#waitlistModal');
   const waitlistPlan=$('#waitlistPlan');
