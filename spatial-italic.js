@@ -45,13 +45,13 @@
 
   const waitlist=$('#waitlistModal');
   const waitlistPlan=$('#waitlistPlan');
-  const waitlistTag=$('#waitlistTag');
   const confirmation=$('#waitlistConfirmation');
-  $$('[data-waitlist-plan]').forEach(button=>button.addEventListener('click',()=>{const plan=button.dataset.waitlistPlan;waitlistPlan.value=plan;waitlistTag.value=plan;confirmation.hidden=true;waitlist.showModal();}));
+  $$('[data-waitlist-plan]').forEach(button=>button.addEventListener('click',()=>{waitlistPlan.value=button.dataset.waitlistPlan;confirmation.hidden=true;waitlist.showModal();}));
   $('.waitlistClose')?.addEventListener('click',()=>waitlist.close());
   waitlist?.addEventListener('click',event=>{if(event.target===waitlist)waitlist.close();});
-  waitlistPlan?.addEventListener('change',()=>{waitlistTag.value=waitlistPlan.value;});
-  $('#waitlistForm')?.addEventListener('submit',event=>{const form=event.currentTarget;if(!form.reportValidity()){event.preventDefault();return;}waitlistTag.value=waitlistPlan.value;const email=form.querySelector('input[name="email"]');email.name='email_address';const button=form.querySelector('button[type="submit"]');button.disabled=true;button.textContent='Invio…';});
+  $('#waitlistForm')?.addEventListener('submit',event=>{const form=event.currentTarget;if(!form.reportValidity()){event.preventDefault();return;}const button=form.querySelector('button[type="submit"]');button.disabled=true;button.textContent='Invio…';});
+
+  if(new URLSearchParams(location.search).get('waitlist')==='ok'){confirmation.hidden=false;waitlist.showModal();history.replaceState({},'',location.pathname+location.hash);}
 
   const offerRail=$('.offerRail');
   const offerPrev=$('.offerPrev');
