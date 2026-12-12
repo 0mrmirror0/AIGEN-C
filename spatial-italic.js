@@ -51,7 +51,7 @@
   $('.waitlistClose')?.addEventListener('click',()=>waitlist.close());
   waitlist?.addEventListener('click',event=>{if(event.target===waitlist)waitlist.close();});
   waitlistPlan?.addEventListener('change',()=>{waitlistTag.value=waitlistPlan.value;});
-  $('#waitlistForm')?.addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget;if(!form.reportValidity())return;waitlistTag.value=waitlistPlan.value;const button=form.querySelector('button[type="submit"]');button.disabled=true;button.textContent='Invio…';const data=new FormData(form);data.set('email_address',data.get('email'));data.delete('email');try{await fetch(form.action,{method:'POST',body:data,mode:'no-cors'});confirmation.hidden=false;button.hidden=true;}catch(error){button.disabled=false;button.textContent='Riprova →';confirmation.hidden=false;confirmation.textContent='Non siamo riusciti a registrarti. Riprova tra poco.';}});
+  $('#waitlistForm')?.addEventListener('submit',event=>{const form=event.currentTarget;if(!form.reportValidity()){event.preventDefault();return;}waitlistTag.value=waitlistPlan.value;const email=form.querySelector('input[name="email"]');email.name='email_address';const button=form.querySelector('button[type="submit"]');button.disabled=true;button.textContent='Invio…';});
 
   const offerRail=$('.offerRail');
   const offerPrev=$('.offerPrev');
