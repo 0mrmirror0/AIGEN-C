@@ -10,7 +10,27 @@
   newsletterToggle?.addEventListener('click',()=>newsletterPanel.hidden?openNewsletter():closeNewsletter());
   $('#newsletterClose')?.addEventListener('click',closeNewsletter);
   $$('[data-newsletter-open]').forEach(button=>button.addEventListener('click',()=>{openNewsletter();newsletterPanel.scrollIntoView({behavior:'smooth',block:'center'});}));
-  $('#newsletterForm')?.addEventListener('submit',event=>{if(location.protocol==='file:'){event.preventDefault();$('#newsletterStatus').textContent='Anteprima: modulo pronto per Kit.';}});
+  $('#newsletterForm')?.addEventListener('submit',async event=>{
+    event.preventDefault();
+    const form=event.currentTarget;
+    const status=$('#newsletterStatus');
+    if(!form.reportValidity())return;
+    if(location.protocol==='file:'){status.textContent='Anteprima: modulo pronto.';return;}
+    const button=form.querySelector('button[type="submit"]');
+    button.disabled=true;
+    status.classList.remove('error');
+    status.textContent='Invio…';
+    try{
+      const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json','X-Requested-With':'XMLHttpRequest'}});
+      const result=await response.json();
+      if(!response.ok||!result.success)throw new Error(result.error_msg||'signup failed');
+      form.reset();
+      status.textContent='Iscrizione completata. Benvenuto nel futuro.';
+    }catch(error){
+      status.classList.add('error');
+      status.textContent='Non siamo riusciti a registrarti. Riprova tra poco.';
+    }finally{button.disabled=false;}
+  });
 
   const lightbox=$('#evidenceLightbox');
   const lightboxMedia=$('[data-lightbox-media]');

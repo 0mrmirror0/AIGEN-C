@@ -29,9 +29,10 @@
           <div class="newsletterPanel" id="newsletterPanel" hidden>
             <div class="modalTop"><div><div class="eyebrow">NEWSLETTER GRATUITA</div><h2>Tre minuti nel futuro</h2></div><button class="iconButton" id="newsletterClose" type="button" aria-label="Chiudi il modulo">×</button></div>
             <p>Una volta alla settimana: le notizie più importanti dalla frontiera, ordinate e spiegate da AIGEN-C.</p>
-            <form class="newsletterForm" id="newsletterForm" method="post" action="https://app.kit.com/forms/9207227/subscriptions">
-              <div class="formGrid"><input type="text" name="fields[first_name]" placeholder="Nome" autocomplete="given-name"><input type="email" name="email_address" placeholder="Email" autocomplete="email" required></div>
-              <label class="consent"><input type="checkbox" required><span>Acconsento al trattamento dei dati per ricevere la newsletter.</span></label>
+            <form class="newsletterForm" id="newsletterForm" method="post" action="https://form.taxi/s/3q8nfcuq">
+              <input type="hidden" name="form_type" value="newsletter">
+              <div class="formGrid"><input type="text" name="first_name" placeholder="Nome" autocomplete="given-name"><input type="email" name="email" placeholder="Email" autocomplete="email" required></div>
+              <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Acconsento al trattamento dei dati per ricevere la newsletter.</span></label>
               <button class="btn primary" type="submit">Iscrivimi</button><span class="formStatus" id="newsletterStatus" role="status" aria-live="polite"></span>
             </form>
           </div>
