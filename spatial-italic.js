@@ -25,7 +25,7 @@
       const result=await response.json();
       if(!response.ok||!result.success)throw new Error(result.error_msg||'signup failed');
       form.reset();
-      status.textContent='Iscrizione completata. Benvenuto nel futuro.';
+      status.textContent='Iscrizione completata, riceverai la newsletter a partire da martedì.';
     }catch(error){
       status.classList.add('error');
       status.textContent='Non siamo riusciti a registrarti. Riprova tra poco.';
