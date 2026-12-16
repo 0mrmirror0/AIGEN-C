@@ -1,28 +1,24 @@
 {
-  "updatedAt": "2026-12-16T01:05:52.037061+00:00",
+  "updatedAt": "2026-12-16T13:00:04.689349+00:00",
   "items": [
+    {
+      "title": "16/12/2026",
+      "text": "Comunicazione di servizio: chi si è iscritto alla newsletter ieri dopo l'invio ha ricevuto una email da C1 e alle 1330 riceverà la newsletter Tre Minuti nel Futuro uscita ieri.",
+      "url": "https://t.me/AIGEN_C/543"
+    },
+    {
+      "title": "16/12/2026",
+      "text": "Fatevi una bella dormita a Natale, dice Jack Clark, uno dei co-fondatori di Anthropic, perché il 2027 sembrerà 10x il 2026, e in futuro le persone guarderanno al 2027 come l’anno di svolta tra età storiche e uno dei mome…",
+      "url": "https://t.me/AIGEN_C/542",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/542/video-d5f1b69685.jpg"
+      }
+    },
     {
       "title": "15/12/2026",
       "text": "Comunicazione di servizio Alcune persone si sono iscritte alla newsletter oggi durante o subito dopo l'invio (siete in tanti...grazie!). Parlandone con C1, abbiamo ritenuto necessario intervenire perchè la newsletter di …",
       "url": "https://t.me/AIGEN_C/540"
-    },
-    {
-      "title": "15/12/2026",
-      "text": "Come ogni martedì alle 13:30, avete ricevuto poco fa la newsletter Tre Minuti nel Futuro - la guida alla Singolarità, con gli interventi video di Marco Rapelli e gli eventi più caldi della settimana. C'è anche il robot m…",
-      "url": "https://t.me/AIGEN_C/539",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/539/image-efa0f58e79.jpg"
-      }
-    },
-    {
-      "title": "15/12/2026",
-      "text": "L'azienda giapponese NEC ha un intero dipartimento sperimentale gestito con AI e agenti. Il capo della divisione è AI, i manager sono AI, e i manager aprono e chiudono subagenti AI per svolgere singoli task. Agli umani r…",
-      "url": "https://t.me/AIGEN_C/538",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/538/video-dab2331e0c.jpg"
-      }
     }
   ]
 }
