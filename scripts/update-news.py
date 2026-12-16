@@ -135,5 +135,22 @@ def from_telegram_html(limit=3):
     return items
 
 items = from_telegram_html()
-Path('news.json').write_text(json.dumps({'updatedAt': datetime.now(timezone.utc).isoformat(), 'items': items}, ensure_ascii=False, indent=2) + '\n')
+target = Path('news.json')
+
+if target.exists():
+    try:
+        previous = json.loads(target.read_text())
+    except (OSError, json.JSONDecodeError):
+        previous = {}
+    if previous.get('items') == items:
+        print(f'No Telegram changes ({len(items)} items)')
+        raise SystemExit(0)
+
+target.write_text(
+    json.dumps(
+        {'updatedAt': datetime.now(timezone.utc).isoformat(), 'items': items},
+        ensure_ascii=False,
+        indent=2,
+    ) + '\n'
+)
 print(f'Wrote {len(items)} items')
