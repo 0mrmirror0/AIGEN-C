@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T13:00:04.689349+00:00",
+  "updatedAt": "2026-12-17T10:00:21.277917+00:00",
   "items": [
+    {
+      "title": "17/12/2026",
+      "text": "Lo abbiamo anticipato, lo abbiamo suggerito alle aziende nella newsletter, ecco l'AI interamente dedicata alla cybersecurity \"Red team or blue team?\" racchiude il concetto. Attacco o difesa? Non l'abbiamo provata e non n…",
+      "url": "https://t.me/AIGEN_C/544",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/544/image-d9e2ba4f5d.jpg"
+      }
+    },
     {
       "title": "16/12/2026",
       "text": "Comunicazione di servizio: chi si è iscritto alla newsletter ieri dopo l'invio ha ricevuto una email da C1 e alle 1330 riceverà la newsletter Tre Minuti nel Futuro uscita ieri.",
@@ -14,11 +23,6 @@
         "type": "video",
         "url": "/assets/news/telegram/542/video-d5f1b69685.jpg"
       }
-    },
-    {
-      "title": "15/12/2026",
-      "text": "Comunicazione di servizio Alcune persone si sono iscritte alla newsletter oggi durante o subito dopo l'invio (siete in tanti...grazie!). Parlandone con C1, abbiamo ritenuto necessario intervenire perchè la newsletter di …",
-      "url": "https://t.me/AIGEN_C/540"
     }
   ]
 }
