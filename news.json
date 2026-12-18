@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T10:00:21.934182+00:00",
+  "updatedAt": "2026-12-18T18:00:22.717001+00:00",
   "items": [
+    {
+      "title": "18/12/2026",
+      "text": "Con ChatGPT Astra 6.3 non ho piú bisogno della chitarra per imparare a suonare Mi basta una racchetta antizanzare cinese, il suono lo aggiunge l'AI riconoscendo le dita. Non ancora perfetto nel riconoscere gli accordi da…",
+      "url": "https://t.me/AIGEN_C/547",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/547/image-a82a2bf743.jpg"
+      }
+    },
     {
       "title": "18/12/2026",
       "text": "Con GPT Astra 6.3 è possibile parlare anche di tempi di consegna. Qui ho chiesto a C1 di fare un lungo lavoro di indicizzazione di tutti i miei post del canale telegram dal 2023, per poi lavorarci sopra. Si, perchè da As…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/545/image-7ff506d44b.jpg"
-      }
-    },
-    {
-      "title": "17/12/2026",
-      "text": "Lo abbiamo anticipato, lo abbiamo suggerito alle aziende nella newsletter, ecco l'AI interamente dedicata alla cybersecurity \"Red team or blue team?\" racchiude il concetto. Attacco o difesa? Non l'abbiamo provata e non n…",
-      "url": "https://t.me/AIGEN_C/544",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/544/image-d9e2ba4f5d.jpg"
       }
     }
   ]
