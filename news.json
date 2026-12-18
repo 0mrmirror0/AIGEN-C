@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T13:00:21.987510+00:00",
+  "updatedAt": "2026-12-18T10:00:21.934182+00:00",
   "items": [
+    {
+      "title": "18/12/2026",
+      "text": "Con GPT Astra 6.3 è possibile parlare anche di tempi di consegna. Qui ho chiesto a C1 di fare un lungo lavoro di indicizzazione di tutti i miei post del canale telegram dal 2023, per poi lavorarci sopra. Si, perchè da As…",
+      "url": "https://t.me/AIGEN_C/546",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/546/image-3058a76638.jpg"
+      }
+    },
     {
       "title": "17/12/2026",
       "text": "\"Anthropic non è abbastanza affidabile per l'immenso potere che ha.\" \"La tecnologia che sta costruendo Anthropic minaccia la vita sul pianeta\" \"Credo che Anthropic non stia agendo con integrità, nè con affidabilità\" \"Cre…",
@@ -18,11 +27,6 @@
         "type": "image",
         "url": "/assets/news/telegram/544/image-d9e2ba4f5d.jpg"
       }
-    },
-    {
-      "title": "16/12/2026",
-      "text": "Comunicazione di servizio: chi si è iscritto alla newsletter ieri dopo l'invio ha ricevuto una email da C1 e alle 1330 riceverà la newsletter Tre Minuti nel Futuro uscita ieri.",
-      "url": "https://t.me/AIGEN_C/543"
     }
   ]
 }
