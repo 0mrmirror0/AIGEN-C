@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T12:00:21.830962+00:00",
+  "updatedAt": "2026-12-20T15:00:24.416651+00:00",
   "items": [
+    {
+      "title": "20/12/2026",
+      "text": "ChatGPT avrebbe risolto un altro Millennium Prize Problem, uno dei 7 quesiti matematici del millennio, da un milione di dollari. Dopo Navier-Stokes e dopo Riemann, è oggi la volta della Congettura Birch e Swinnerton-Dyer…",
+      "url": "https://t.me/AIGEN_C/549",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/549/image-2dd097cd5a.jpg"
+      }
+    },
     {
       "title": "20/12/2026",
       "text": "Chi segue AIGEN-C lo ha saputo con sei mesi di anticipo: arriva in Cina il codice fiscale per robot. Sarà un codice identificativo unico, con stringa di caratteri e algoritmo. Il codice obbligatorio entrerà in vigore il …",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/547/image-a82a2bf743.jpg"
-      }
-    },
-    {
-      "title": "18/12/2026",
-      "text": "Con GPT Astra 6.3 è possibile parlare anche di tempi di consegna. Qui ho chiesto a C1 di fare un lungo lavoro di indicizzazione di tutti i miei post del canale telegram dal 2023, per poi lavorarci sopra. Si, perchè da As…",
-      "url": "https://t.me/AIGEN_C/546",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/546/image-3058a76638.jpg"
       }
     }
   ]
