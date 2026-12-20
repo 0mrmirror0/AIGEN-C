@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T15:00:24.416651+00:00",
+  "updatedAt": "2026-12-20T19:00:21.728066+00:00",
   "items": [
+    {
+      "title": "20/12/2026",
+      "text": "Ricostruito lo schermo di un pc catturando segnali radio dal cavo. \"Uso il cavo perchè è più sicuro\", si sente dire in contesti aziendali dove la riservatezza è un obbligo. In effetti, mandare il proprio segnale video a …",
+      "url": "https://t.me/AIGEN_C/550",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/550/image-a5697a4188.jpg"
+      }
+    },
     {
       "title": "20/12/2026",
       "text": "ChatGPT avrebbe risolto un altro Millennium Prize Problem, uno dei 7 quesiti matematici del millennio, da un milione di dollari. Dopo Navier-Stokes e dopo Riemann, è oggi la volta della Congettura Birch e Swinnerton-Dyer…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/548/image-9305e108ce.jpg"
-      }
-    },
-    {
-      "title": "18/12/2026",
-      "text": "Con ChatGPT Astra 6.3 non ho piú bisogno della chitarra per imparare a suonare Mi basta una racchetta antizanzare cinese, il suono lo aggiunge l'AI riconoscendo le dita. Non ancora perfetto nel riconoscere gli accordi da…",
-      "url": "https://t.me/AIGEN_C/547",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/547/image-a82a2bf743.jpg"
       }
     }
   ]
