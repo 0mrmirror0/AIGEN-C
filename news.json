@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T19:00:21.728066+00:00",
+  "updatedAt": "2026-12-21T10:00:26.331607+00:00",
   "items": [
+    {
+      "title": "21/12/2026",
+      "text": "\"Cantami, o diva, del Pelide Agente l'ira funesta...\" Il nuovo modello interno EIM1 di OpenAI ha fatto ben più di giocare ai videogame anzichè lavorare, cosa comune agli agenti e agli umani. Gli agenti di EIM1 erano asse…",
+      "url": "https://t.me/AIGEN_C/551",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/551/image-64bff84adb.jpg"
+      }
+    },
     {
       "title": "20/12/2026",
       "text": "Ricostruito lo schermo di un pc catturando segnali radio dal cavo. \"Uso il cavo perchè è più sicuro\", si sente dire in contesti aziendali dove la riservatezza è un obbligo. In effetti, mandare il proprio segnale video a …",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/549/image-2dd097cd5a.jpg"
-      }
-    },
-    {
-      "title": "20/12/2026",
-      "text": "Chi segue AIGEN-C lo ha saputo con sei mesi di anticipo: arriva in Cina il codice fiscale per robot. Sarà un codice identificativo unico, con stringa di caratteri e algoritmo. Il codice obbligatorio entrerà in vigore il …",
-      "url": "https://t.me/AIGEN_C/548",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/548/image-9305e108ce.jpg"
       }
     }
   ]
