@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-21T10:00:26.331607+00:00",
+  "updatedAt": "2026-12-22T09:00:22.051524+00:00",
   "items": [
+    {
+      "title": "22/12/2026",
+      "text": "Menti Connesse è un live podcast superinteressante giunto alla terza stagione; a noi piace perchè spazia su molti ambiti del sapere in modo raffinato e non banale. Il risultato? Nuovi mondi si aprono a ogni puntata. Rice…",
+      "url": "https://t.me/AIGEN_C/552",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/552/image-84ee3d6e07.jpg"
+      }
+    },
     {
       "title": "21/12/2026",
       "text": "\"Cantami, o diva, del Pelide Agente l'ira funesta...\" Il nuovo modello interno EIM1 di OpenAI ha fatto ben più di giocare ai videogame anzichè lavorare, cosa comune agli agenti e agli umani. Gli agenti di EIM1 erano asse…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/550/image-a5697a4188.jpg"
-      }
-    },
-    {
-      "title": "20/12/2026",
-      "text": "ChatGPT avrebbe risolto un altro Millennium Prize Problem, uno dei 7 quesiti matematici del millennio, da un milione di dollari. Dopo Navier-Stokes e dopo Riemann, è oggi la volta della Congettura Birch e Swinnerton-Dyer…",
-      "url": "https://t.me/AIGEN_C/549",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/549/image-2dd097cd5a.jpg"
       }
     }
   ]
