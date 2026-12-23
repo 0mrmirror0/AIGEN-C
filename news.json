@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-22T13:00:21.202079+00:00",
+  "updatedAt": "2026-12-23T09:00:21.581292+00:00",
   "items": [
+    {
+      "title": "23/12/2026",
+      "text": "Una civiltà di agenti nei laboratori di Anthropic? METR, una organizzazione che si occupa di benchmark delle AI, ha studiato per più di due mesi i sistemi interni di Anthropic per capire se le flotte di agenti autonomi u…",
+      "url": "https://t.me/AIGEN_C/555",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/555/image-75f84f6a57.jpg"
+      }
+    },
     {
       "title": "22/12/2026",
       "text": "Come ogni martedì alle 13:30, avete ricevuto poco fa la newsletter Tre Minuti nel Futuro. Contiene gli eventi più caldi della settimana nello spazio AI e Singolarità. Controllate la inbox e la cartella spam; se per caso …",
@@ -13,15 +22,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/553/image-9db8b52f25.jpg"
-      }
-    },
-    {
-      "title": "22/12/2026",
-      "text": "Menti Connesse è un live podcast superinteressante giunto alla terza stagione; a noi piace perchè spazia su molti ambiti del sapere in modo raffinato e non banale. Il risultato? Nuovi mondi si aprono a ogni puntata. Rice…",
-      "url": "https://t.me/AIGEN_C/552",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/552/image-84ee3d6e07.jpg"
       }
     }
   ]
