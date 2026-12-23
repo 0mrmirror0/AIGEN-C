@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T09:00:21.581292+00:00",
+  "updatedAt": "2026-12-23T17:00:21.159163+00:00",
   "items": [
+    {
+      "title": "23/12/2026",
+      "text": "La diagnosi \"completamente paralizzato da lì in giù\" è forse destinata a scomparire. Un uomo paralizzato da 39 anni è riuscito a riprendere il controllo degli arti grazie a uno stimolatore impiantato nella colonna verteb…",
+      "url": "https://t.me/AIGEN_C/556",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/556/image-6d26d2702f.jpg"
+      }
+    },
     {
       "title": "23/12/2026",
       "text": "Una civiltà di agenti nei laboratori di Anthropic? METR, una organizzazione che si occupa di benchmark delle AI, ha studiato per più di due mesi i sistemi interni di Anthropic per capire se le flotte di agenti autonomi u…",
@@ -14,15 +23,6 @@
       "title": "22/12/2026",
       "text": "Come ogni martedì alle 13:30, avete ricevuto poco fa la newsletter Tre Minuti nel Futuro. Contiene gli eventi più caldi della settimana nello spazio AI e Singolarità. Controllate la inbox e la cartella spam; se per caso …",
       "url": "https://t.me/AIGEN_C/554"
-    },
-    {
-      "title": "22/12/2026",
-      "text": "Attacchi informatici dichiarati negli ultimi 90 giorni. Welcome to the new normal, lo scriviamo spesso... [Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI e Singolarità: ]",
-      "url": "https://t.me/AIGEN_C/553",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/553/image-9db8b52f25.jpg"
-      }
     }
   ]
 }
