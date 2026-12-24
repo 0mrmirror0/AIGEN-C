@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-24T13:00:21.562588+00:00",
+  "updatedAt": "2026-12-24T15:00:26.690133+00:00",
   "items": [
+    {
+      "title": "24/12/2026",
+      "text": "Avevamo già menzionato EIM1 di OpenAI che invece di riprogettare chip ha organizzato un matrimonio collettivo tra tutti i suoi agenti. Sono arrivate le immagini [Il canale più innovativo d’Italia con le notizie dalla fro…",
+      "url": "https://t.me/AIGEN_C/558",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/558/image-fa9a7e4b7d.jpg"
+      }
+    },
     {
       "title": "24/12/2026",
       "text": "Abbiamo scritto spesso che, secondo molti osservatori, il Natale 2026 potrebbe essere l'ultimo Natale che celebreremo 'come una volta': . Questo perché il 2027 sarà l'anno più ricco di innovazione della Storia a una velo…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/556/image-6d26d2702f.jpg"
-      }
-    },
-    {
-      "title": "23/12/2026",
-      "text": "Una civiltà di agenti nei laboratori di Anthropic? METR, una organizzazione che si occupa di benchmark delle AI, ha studiato per più di due mesi i sistemi interni di Anthropic per capire se le flotte di agenti autonomi u…",
-      "url": "https://t.me/AIGEN_C/555",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/555/image-75f84f6a57.jpg"
       }
     }
   ]
