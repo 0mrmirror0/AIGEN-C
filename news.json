@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-24T15:00:26.690133+00:00",
+  "updatedAt": "2026-12-27T11:00:34.676115+00:00",
   "items": [
+    {
+      "title": "27/12/2026",
+      "text": "Benvenuti ai nuovi iscritti al canale...! Durante l'ultima puntata di 40 Minuti nel Futuro su Border Nights (disponibile su Youtube, oppure martedí nella newsletter) ho mostrato velocemente il sito Qui un video di impatt…",
+      "url": "https://t.me/AIGEN_C/559",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/559/video-126bd72b02.jpg"
+      }
+    },
     {
       "title": "24/12/2026",
       "text": "Avevamo già menzionato EIM1 di OpenAI che invece di riprogettare chip ha organizzato un matrimonio collettivo tra tutti i suoi agenti. Sono arrivate le immagini [Il canale più innovativo d’Italia con le notizie dalla fro…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/557/video-2f62db7592.jpg"
-      }
-    },
-    {
-      "title": "23/12/2026",
-      "text": "La diagnosi \"completamente paralizzato da lì in giù\" è forse destinata a scomparire. Un uomo paralizzato da 39 anni è riuscito a riprendere il controllo degli arti grazie a uno stimolatore impiantato nella colonna verteb…",
-      "url": "https://t.me/AIGEN_C/556",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/556/image-6d26d2702f.jpg"
       }
     }
   ]
