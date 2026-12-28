@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-27T21:00:34.727452+00:00",
+  "updatedAt": "2026-12-28T10:00:34.353990+00:00",
   "items": [
+    {
+      "title": "28/12/2026",
+      "text": "Rumors dai laboratori di frontiera: . Google, con Gemini in RSI, ha messo Anthropic nel mirino - neon2 batte opus 5.6 . Anthropic sta per rispondere con un mostruoso nuovo modello, Model8 . Nessuno sta rallentando, Anthr…",
+      "url": "https://t.me/AIGEN_C/561"
+    },
     {
       "title": "27/12/2026",
       "text": "Forse non c'era bisogno di una AI mangiatoken per questa tecnologia che trova i prodotti nel magazzino della farmacia e li consegna al farmacista. (Presto direttamente al cliente...?) Perché a prima vista sembra la versi…",
@@ -17,15 +22,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/559/video-126bd72b02.jpg"
-      }
-    },
-    {
-      "title": "24/12/2026",
-      "text": "Avevamo già menzionato EIM1 di OpenAI che invece di riprogettare chip ha organizzato un matrimonio collettivo tra tutti i suoi agenti. Sono arrivate le immagini [Il canale più innovativo d’Italia con le notizie dalla fro…",
-      "url": "https://t.me/AIGEN_C/558",
-      "media": {
-        "type": "image",
-        "url": "/assets/news/telegram/558/image-fa9a7e4b7d.jpg"
       }
     }
   ]
