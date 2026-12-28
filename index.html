@@ -26,11 +26,11 @@
           <div class="newsletterPanel" id="newsletterPanel" hidden>
             <div class="modalTop"><div><div class="eyebrow">NEWSLETTER GRATUITA</div><h2>Tre minuti nel futuro</h2></div><button class="iconButton" id="newsletterClose" type="button" aria-label="Chiudi il modulo">×</button></div>
             <p>Una volta alla settimana: le notizie più importanti dalla frontiera, ordinate e spiegate da AIGEN-C.</p>
-            <form class="newsletterForm" id="newsletterForm" method="post" action="https://form.taxi/s/3q8nfcuq">
+            <form class="newsletterForm" id="newsletterForm" method="post" action="https://app.kit.com/forms/8566895/subscriptions">
               <input type="hidden" name="form_type" value="newsletter">
               <div class="formGrid"><input type="text" name="first_name" placeholder="Nome" autocomplete="given-name"><input type="email" name="email" placeholder="Email" autocomplete="email" required></div>
               <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Acconsento al trattamento dei dati per ricevere la newsletter.</span></label>
-              <button class="btn primary" type="submit">Iscrivimi</button><span class="formStatus" id="newsletterStatus" role="status" aria-live="polite"></span>
+              <button class="btn primary" type="submit" disabled data-kit-submit>Iscrivimi</button><span class="formStatus" id="newsletterStatus" role="status" aria-live="polite"></span>
             </form>
           </div>
         </div>
@@ -72,7 +72,7 @@
         </div>
       </section>
 
-      <section id="contatti" aria-labelledby="contact-title"><div class="sectionHead"><div class="eyebrow">PARLIAMONE</div><h2 class="title" id="contact-title">Contattaci</h2></div><form class="contactForm" action="https://formspree.io/f/xvzykpak" method="POST"><input type="text" name="name" placeholder="Nome e azienda" required><input type="email" name="email" placeholder="Email" required><textarea name="message" placeholder="In cosa vuoi guardare più avanti?" required></textarea><input type="hidden" name="_subject" value="Nuovo contatto dal sito AIGEN-C"><button class="btn primary" type="submit">Invia →</button></form></section>
+      <section id="contatti" aria-labelledby="contact-title"><div class="sectionHead"><div class="eyebrow">PARLIAMONE</div><h2 class="title" id="contact-title">Contattaci</h2></div><form class="contactForm" action="https://formspree.io/f/xvzykpak" method="POST"><input type="text" name="name" placeholder="Nome e azienda" required><input type="email" name="email" placeholder="Email" required><textarea name="message" placeholder="In cosa vuoi guardare più avanti?" required></textarea><input type="hidden" name="_subject" value="Nuovo contatto dal sito AIGEN-C"><button class="btn primary" type="submit" disabled data-kit-submit>Invia →</button></form></section>
 
       <footer class="legalFooter"><strong>AIGEN-C</strong><nav aria-label="Link legali"><a href="https://aigen-c.com/privacy-policy/">Privacy</a><a href="https://aigen-c.com/cookie-policy/">Cookie</a><a href="https://aigen-c.com/note-legali/">Note legali</a></nav></footer>
     </div>
@@ -80,9 +80,11 @@
 
   <dialog class="lightbox" id="evidenceLightbox"><div class="lightboxShell"><button class="iconButton lightboxClose" type="button" aria-label="Chiudi">×</button><button class="lightboxNav lightboxPrev" type="button" aria-label="Scheda precedente">←</button><button class="lightboxNav lightboxNext" type="button" aria-label="Scheda successiva">→</button><div class="lightboxMedia" data-lightbox-media></div><div class="lightboxInfo"><time data-lightbox-date></time><div><h2 data-lightbox-title></h2><p class="lightboxDescription" data-lightbox-description></p><a class="lightboxCredit" data-lightbox-credit target="_blank" rel="noopener"></a></div><span class="lightboxCounter" data-lightbox-counter></span></div></div></dialog>
 
-  <dialog class="waitlistModal" id="waitlistModal"><form class="waitlistCard" id="waitlistForm" method="post" action="https://form.taxi/s/3q8nfcuq"><button class="iconButton waitlistClose" type="button" aria-label="Chiudi">×</button><div class="eyebrow">ACCESSO ANTICIPATO</div><h2>Join the waitlist</h2><p>Ti avviseremo quando il piano sarà disponibile. Continuerai a ricevere la newsletter gratuita.</p><label>Piano<select name="plan" id="waitlistPlan"><option value="wait-plus">Plus</option><option value="wait-business">Business</option></select></label><label>Email<input type="email" name="email" placeholder="nome@email.it" autocomplete="email" required></label><label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Acconsento al trattamento dei dati e all’iscrizione alla newsletter gratuita.</span></label><button class="btn primary" type="submit">Invia →</button><div class="waitlistConfirmation" id="waitlistConfirmation" role="status" aria-live="polite" hidden>Grazie. Ti abbiamo segnato nella lista: nessuna seconda newsletter, solo un avviso quando apriremo.</div></form></dialog>
+  <dialog class="waitlistModal" id="waitlistModal"><form class="waitlistCard" id="waitlistForm" method="post" action="https://app.kit.com/forms/10394526/subscriptions"><button class="iconButton waitlistClose" type="button" aria-label="Chiudi">×</button><div class="eyebrow">ACCESSO ANTICIPATO</div><h2>Join the waitlist</h2><p>Ti avviseremo quando il piano sarà disponibile.</p><label>Piano<select name="plan" id="waitlistPlan"><option value="wait-plus">Plus</option><option value="wait-business">Business</option></select></label><label>Email<input type="email" name="email" placeholder="nome@email.it" autocomplete="email" required></label><label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Acconsento al trattamento dei dati per ricevere aggiornamenti sulla lista d’attesa.</span></label><button class="btn primary" type="submit" disabled data-kit-submit>Invia →</button><div class="waitlistConfirmation" id="waitlistConfirmation" role="status" aria-live="polite" hidden>Grazie. Ti abbiamo segnato nella lista: nessuna seconda newsletter, solo un avviso quando apriremo.</div></form></dialog>
 
   <script src="evidence-carousel/carousel-preview.js"></script>
   <script src="spatial-italic.js"></script>
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.onda').play().catch(()=>{});</script></body>
 </html>
+
+<script src="/kit-signup.js"></script>
