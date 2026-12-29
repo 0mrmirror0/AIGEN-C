@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-29T14:00:34.476039+00:00",
+  "updatedAt": "2026-12-29T16:00:34.867673+00:00",
   "items": [
+    {
+      "title": "29/12/2026",
+      "text": "Il 2027 deve ancora partire...ma forse oggi ha fatto il check-in. Potrebbe essere in arrivo la conferma alla Grande Teoria Unificata della Matematica. Un anonimo ha pubblicato poco fa su Github circa 100Gb di codice, che…",
+      "url": "https://t.me/AIGEN_C/565"
+    },
     {
       "title": "29/12/2026",
       "text": "Comunicazione di servizio per le persone che si sono iscritte alla newsletter oggi dopo l'invio (ore 13:30): il nostro agente C1 vi contatterà a breve via email, per farvi avere la newsletter di oggi che avete perso. Tes…",
@@ -13,15 +18,6 @@
       "media": {
         "type": "image",
         "url": "/assets/news/telegram/563/image-efa0f58e79.jpg"
-      }
-    },
-    {
-      "title": "28/12/2026",
-      "text": "L'azienda cinese Agibot ha annunciato questo nuovo robot. Il lancio è previsto per il 29 dicembre. Da notare l'incredibile destrezza. Non siamo molto lontani dai primi minuti di Animatrix, il profetico cartoon della saga…",
-      "url": "https://t.me/AIGEN_C/562",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/562/video-722cbf6292.jpg"
       }
     }
   ]
