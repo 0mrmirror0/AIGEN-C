@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-29T13:00:34.225299+00:00",
+  "updatedAt": "2026-12-29T14:00:34.476039+00:00",
   "items": [
+    {
+      "title": "29/12/2026",
+      "text": "Comunicazione di servizio per le persone che si sono iscritte alla newsletter oggi dopo l'invio (ore 13:30): il nostro agente C1 vi contatterà a breve via email, per farvi avere la newsletter di oggi che avete perso. Tes…",
+      "url": "https://t.me/AIGEN_C/564"
+    },
     {
       "title": "29/12/2026",
       "text": "Come ogni martedì alle 13:30, avete ricevuto poco fa la newsletter Tre Minuti nel Futuro - la guida alla Singolarità, con gli interventi video di Marco Rapelli e gli eventi più caldi della settimana. C'è anche il robot s…",
@@ -18,11 +23,6 @@
         "type": "video",
         "url": "/assets/news/telegram/562/video-722cbf6292.jpg"
       }
-    },
-    {
-      "title": "28/12/2026",
-      "text": "Rumors dai laboratori di frontiera: . Google, con Gemini in RSI, ha messo Anthropic nel mirino - neon2 batte opus 5.6 . Anthropic sta per rispondere con un mostruoso nuovo modello, Model8 . Nessuno sta rallentando, Anthr…",
-      "url": "https://t.me/AIGEN_C/561"
     }
   ]
 }
