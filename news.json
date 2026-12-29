@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-28T15:00:39.280917+00:00",
+  "updatedAt": "2026-12-29T13:00:34.225299+00:00",
   "items": [
+    {
+      "title": "29/12/2026",
+      "text": "Come ogni martedì alle 13:30, avete ricevuto poco fa la newsletter Tre Minuti nel Futuro - la guida alla Singolarità, con gli interventi video di Marco Rapelli e gli eventi più caldi della settimana. C'è anche il robot s…",
+      "url": "https://t.me/AIGEN_C/563",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/563/image-efa0f58e79.jpg"
+      }
+    },
     {
       "title": "28/12/2026",
       "text": "L'azienda cinese Agibot ha annunciato questo nuovo robot. Il lancio è previsto per il 29 dicembre. Da notare l'incredibile destrezza. Non siamo molto lontani dai primi minuti di Animatrix, il profetico cartoon della saga…",
@@ -14,15 +23,6 @@
       "title": "28/12/2026",
       "text": "Rumors dai laboratori di frontiera: . Google, con Gemini in RSI, ha messo Anthropic nel mirino - neon2 batte opus 5.6 . Anthropic sta per rispondere con un mostruoso nuovo modello, Model8 . Nessuno sta rallentando, Anthr…",
       "url": "https://t.me/AIGEN_C/561"
-    },
-    {
-      "title": "27/12/2026",
-      "text": "Forse non c'era bisogno di una AI mangiatoken per questa tecnologia che trova i prodotti nel magazzino della farmacia e li consegna al farmacista. (Presto direttamente al cliente...?) Perché a prima vista sembra la versi…",
-      "url": "https://t.me/AIGEN_C/560",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/560/video-243c6feb4e.jpg"
-      }
     }
   ]
 }
