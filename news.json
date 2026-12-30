@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-30T09:00:34.133854+00:00",
+  "updatedAt": "2026-12-30T15:00:34.471337+00:00",
   "items": [
+    {
+      "title": "30/12/2026",
+      "text": "Questo è NEO e sta facendo jogging su un lago salato negli USA. NEO è il robot umanoide di 1x, azienda californiana. Ha corso per 5 minuti senza cavi nè controllo remoto. Una volta aperto il pacco, l'attivazione è sempli…",
+      "url": "https://t.me/AIGEN_C/567",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/567/video-300f30cb04.jpg"
+      }
+    },
     {
       "title": "30/12/2026",
       "text": "Ecco il nuovo robot di Agibot: si chiama Nora. Credo che il 2027 sarà l'anno in cui appariranno i primi robot indistinguibili dagli esseri umani. [ Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI…",
@@ -14,11 +23,6 @@
       "title": "29/12/2026",
       "text": "Il 2027 deve ancora partire...ma forse oggi ha fatto il check-in. Potrebbe essere in arrivo la conferma alla Grande Teoria Unificata della Matematica. Un anonimo ha pubblicato poco fa su Github circa 100Gb di codice, che…",
       "url": "https://t.me/AIGEN_C/565"
-    },
-    {
-      "title": "29/12/2026",
-      "text": "Comunicazione di servizio per le persone che si sono iscritte alla newsletter oggi dopo l'invio (ore 13:30): il nostro agente C1 vi contatterà a breve via email, per farvi avere la newsletter di oggi che avete perso. Tes…",
-      "url": "https://t.me/AIGEN_C/564"
     }
   ]
 }
