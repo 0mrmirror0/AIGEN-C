@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-31T09:44:21.604427+00:00",
+  "updatedAt": "2026-12-31T16:00:39.636180+00:00",
   "items": [
+    {
+      "title": "31/12/2026",
+      "text": "Comunicazione di servizio: Ultimamente mandiamo spesso video. Cerchiamo sempre di mandare video di piccole dimensioni per non riempirvi il telefono. Un modo ancora migliore è impostare telegram per non scaricare in autom…",
+      "url": "https://t.me/AIGEN_C/569",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/569/video-efa0f58e79.jpg"
+      }
+    },
     {
       "title": "31/12/2026",
       "text": "IL GIORNO IN CUI IL SALOTTO È DIVENTATO UNO STRUMENTO MUSICALE Un developer ( @javpixel_art ) ha trasformato un normale divano di casa e pochi cuscini in un set di batteria elettronica a ben nove zone. La particolarità g…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/567/video-300f30cb04.jpg"
-      }
-    },
-    {
-      "title": "30/12/2026",
-      "text": "Ecco il nuovo robot di Agibot: si chiama Nora. Credo che il 2027 sarà l'anno in cui appariranno i primi robot indistinguibili dagli esseri umani. [ Il canale più innovativo d’Italia con le notizie dalla frontiera AI, RSI…",
-      "url": "https://t.me/AIGEN_C/566",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/566/video-a3133392ac.jpg"
       }
     }
   ]
