@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-31T16:00:39.636180+00:00",
+  "updatedAt": "2027-01-01T11:00:34.500092+00:00",
   "items": [
+    {
+      "title": "01/01/2027",
+      "text": "C’è una scuola negli USA dove i bambini finiscono tutta la matematica, scienze e lettura in sole 2 ore al mattino, usando un software di AI personalizzato. I bimbi (4h & 5th grade, fascia 9-11 anni) NON chattano con le A…",
+      "url": "https://t.me/AIGEN_C/570",
+      "media": {
+        "type": "image",
+        "url": "/assets/news/telegram/570/image-f75cf3fc50.jpg"
+      }
+    },
     {
       "title": "31/12/2026",
       "text": "Comunicazione di servizio: Ultimamente mandiamo spesso video. Cerchiamo sempre di mandare video di piccole dimensioni per non riempirvi il telefono. Un modo ancora migliore è impostare telegram per non scaricare in autom…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/568/video-df99b26143.jpg"
-      }
-    },
-    {
-      "title": "30/12/2026",
-      "text": "Questo è NEO e sta facendo jogging su un lago salato negli USA. NEO è il robot umanoide di 1x, azienda californiana. Ha corso per 5 minuti senza cavi nè controllo remoto. Una volta aperto il pacco, l'attivazione è sempli…",
-      "url": "https://t.me/AIGEN_C/567",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/567/video-300f30cb04.jpg"
       }
     }
   ]
