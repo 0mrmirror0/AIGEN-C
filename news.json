@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2027-01-01T11:00:34.500092+00:00",
+  "updatedAt": "2027-01-02T14:00:34.476375+00:00",
   "items": [
+    {
+      "title": "02/01/2027",
+      "text": "Ne avevamo parlato mesi fa, ora il drone antizanzare Tornyol è in prevendita! Le zanzare... ...sono sopravvissute alle bonifiche delle paludi, al DDT e ai tentativi di sterilizzazione per via genetica . Ora, le zanzare s…",
+      "url": "https://t.me/AIGEN_C/571",
+      "media": {
+        "type": "video",
+        "url": "/assets/news/telegram/571/video-76703d0638.jpg"
+      }
+    },
     {
       "title": "01/01/2027",
       "text": "C’è una scuola negli USA dove i bambini finiscono tutta la matematica, scienze e lettura in sole 2 ore al mattino, usando un software di AI personalizzato. I bimbi (4h & 5th grade, fascia 9-11 anni) NON chattano con le A…",
@@ -17,15 +26,6 @@
       "media": {
         "type": "video",
         "url": "/assets/news/telegram/569/video-efa0f58e79.jpg"
-      }
-    },
-    {
-      "title": "31/12/2026",
-      "text": "IL GIORNO IN CUI IL SALOTTO È DIVENTATO UNO STRUMENTO MUSICALE Un developer ( @javpixel_art ) ha trasformato un normale divano di casa e pochi cuscini in un set di batteria elettronica a ben nove zone. La particolarità g…",
-      "url": "https://t.me/AIGEN_C/568",
-      "media": {
-        "type": "video",
-        "url": "/assets/news/telegram/568/video-df99b26143.jpg"
       }
     }
   ]
